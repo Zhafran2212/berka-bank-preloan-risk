@@ -23,14 +23,13 @@ Which account characteristics observed **strictly before loan issuance** are mos
   - Excluded permanent loan repayment orders (`k_symbol = 'UVER'`).
 
 ### 1. Executive Overview
-![Executive Overview](images/page1_overview.jpg)
+![Executive Overview](images/page1_overview.jpg.jpg)
 
 ### 2. Pre-Loan Risk Signals
-![Pre-Loan Risk Signals](images/page2_signals.jpg)
+![Pre-Loan Risk Signals](images/page2_signals.jpg.jpg)
 
 ### 3. Loan Explorer & Methodology
-![Loan Explorer and Methodology](images/page3_explorer.jpg)
-
+![Loan Explorer and Methodology](images/page3_explorer.jpg.jpg)
 ## Tools Used
 - **PostgreSQL 18:** Relational schema design, bulk `COPY`, data cleaning, CTEs, window functions (`NTILE`, `RANK`, `SUM() OVER`), and views.
 - **Power BI Desktop:** DAX measures, interactive cross-filtering, and executive dashboard design.
