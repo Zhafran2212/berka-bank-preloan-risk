@@ -22,16 +22,14 @@ Which account characteristics observed **strictly before loan issuance** are mos
   - Included only credit cards with `issued_date < loan_date`.
   - Excluded permanent loan repayment orders (`k_symbol = 'UVER'`).
 
-## Dashboard Previews
-
 ### 1. Executive Overview
-[images/page1_overview.jpg]
+![Executive Overview](images/page1_overview.jpg)
 
 ### 2. Pre-Loan Risk Signals
-[images/page2_signals.jpg]
+![Pre-Loan Risk Signals](images/page2_signals.jpg)
 
 ### 3. Loan Explorer & Methodology
-[images/page3_explorer.jpg]
+![Loan Explorer and Methodology](images/page3_explorer.jpg)
 
 ## Tools Used
 - **PostgreSQL 18:** Relational schema design, bulk `COPY`, data cleaning, CTEs, window functions (`NTILE`, `RANK`, `SUM() OVER`), and views.
