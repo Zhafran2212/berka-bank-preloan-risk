@@ -9,7 +9,7 @@ Which account characteristics observed **strictly before loan issuance** are mos
 - **Portfolio Baseline:** 682 total loans across 8 Czech regions (606 good/OK loans in statuses A/C, 76 problem loans in statuses B/D; **11.14%** problem-loan rate; **15.58M CZK** exposure).
 - **Pre-Loan Negative Balance:** All **27 accounts** that recorded at least one negative balance strictly before `loan_date` ended up as problem loans (**100.00%** vs. **7.48%** for accounts without prior negative balances).
 - **Pre-Loan Credit Card Ownership:** None of the **36 accounts** with a credit card issued before `loan_date` entered problem status (**0.00%** vs. **11.76%** for accounts without a pre-loan card).
-- **Statement Frequency & Region:** Accounts with post-transaction statements showed higher problem-loan rates (**18.75%**) than weekly (**12.09%**) or monthly (**10.55%**) statements. Regionally, west Bohemia (**15.79%**) and north Moravia (**15.38%**) had the highest rates, while north Bohemia had the lowest (**1.64%**).
+- **Statement Frequency & Region:** Accounts with post-transaction statements showed higher problem-loan rates (**18.75%**, 6/32) than weekly (**12.09%**, 11/91) or monthly (**10.55%**, 59/559) statements. Regionally, west Bohemia (**15.79%**, 9/57) and north Moravia (**15.38%**, 18/117) had the highest rates, while north Bohemia had the lowest (**1.64%**, 1/61).
 
 > **Note:** Because the dataset contains only **76 problem loans** from a **1999 Czech bank (PKDD'99)**, all findings represent historical correlations, not causal predictions.
 
